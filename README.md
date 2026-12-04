@@ -307,3 +307,63 @@ Coming soon!
 For now, you're welcome to look at my <b>(2024-02-21) UPDATED</b> [paper submitted for a Research Talk](./BLACK-D_and_PRISBREY-K_-_FHTC_2024_-_Reused_Manuscript_Fragments_update_2024-02-21.pdf) as a PDF. I think the [slide deck for my presentation](RestOfStory_-_MSReuseAsFHInfo.pdf) (also as a PDF) is even more informative, and it has lots more pictures.
 
 You're also welcome to have a look at [the model-training code](./fndtnl_cnn_ms_reuse_clssfctn_trn.py).
+
+**Update 2026-12-04**
+
+This project is ongoing through at least the time I'm writing this 
+README update, let me check Cygwin really quickly...
+
+```bash
+=====..........................................................retval=0.........
+
+ <=> conda environment, blank means none activated
+ <=> git branch, blank means not in a git repo
+bballdave025@MY-MACHINE ~
+$ trpdate
+Fri Dec  4 12:59:55 MST 2026
+1796414395
+1796414395_2026-12-04T125955-0700
+=====..........................................................retval=0.........
+
+ <=> conda environment, blank means none activated
+ <=> git branch, blank means not in a git repo
+bballdave025@MY-MACHINE ~
+$ type trpdate
+trpdate is aliased to `tripledate'
+=====..........................................................retval=0.........
+
+ <=> conda environment, blank means none activated
+ <=> git branch, blank means not in a git repo
+bballdave025@MY-MACHINE ~
+$ type tripledate
+tripledate is aliased to `date && date +'%s' && date +'%s_%Y-%m-%dT%H%M%S%z''
+=====..........................................................retval=0.........
+
+ <=> conda environment, blank means none activated
+ <=> git branch, blank means not in a git repo
+bballdave025@MY-MACHINE ~
+$
+```
+
+through at least Friday, December 4, 2026, very shortly before 13:00.
+
+The ontology for the classification experiments whose publication I 
+want to finish during 2026 has components at
+
+https://github.com/bballdave025/fhtw-paper-code-prep
+
+and
+
+https://github.com/bballdave025/rib-wrist-in-bin-din
+
+as well as something for ~~any developers~~ the current 
+developer (for a.k.a. me, for a.k.a. Dave, for a.k.a. bballdave025,) 
+to check out &mdash; the private repo (private so that the valuable 
+dataset files and the progress of usage/rights can be used without 
+concern) at
+
+https://github.com/bballdave025/rmmfb-private
+
+The project is now called RMMFB (prounounced R-double-M-F-B,) which
+stands for **R**eused **M**anuscript and **M**achine-created
+**F**ragments in **B**indings.
