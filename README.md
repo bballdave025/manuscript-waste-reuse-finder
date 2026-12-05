@@ -7,6 +7,27 @@ It represents Research and Development on a tool to find document images where m
 <b>Edit:</b> Our [initial-findings paper](https://www.academia.edu/120229768/Manuscript_Fragments_Reused_in_Bindings_as_Untapped_Genealogical_Sources_Opportunities_for_Family_History_and_Manuscript_Studies_to_Easily_Provide_Information_for_One_Another_All_with_the_Help_of_Machine_Learning)
 is now up on Academia.edu . I'm working on a model that can find lots of types of manuscript re-use as well as some other. 
 
+<br/>
+
+<hr/>
+
+# RMMFB Component Links
+
+- [manuscript-waste-reuse-finder](https://github.com/bballdave025/manuscript-waste-reuse-finder) — the 2024 conference presentation and initial experiment.
+- [Family History Technology Workshop](https://fhtw.byu.edu/) — conference context.
+- [Academia.edu paper](https://www.academia.edu/120229768/Manuscript_Fragments_Reused_in_Bindings_as_Untapped_Genealogical_Sources_Opportunities_for_Family_History_and_Manuscript_Studies_to_Easily_Provide_Information_for_One_Another_All_with_the_Help_of_Machine_Learning) — the paper with coauthor Keith Prisbrey based on the early work.
+- [congenial-chainsaw-rmfb-html](https://github.com/bballdave025/congenial-chainsaw-rmfb-html) — the finer-grained reuse ontology.
+- [dwb-ip-notes](https://github.com/bballdave025/dwb-ip-notes) — project and IP vision notes.
+- [fhtw-paper-code-prep](https://github.com/bballdave025/fhtw-paper-code-prep) — paper and code preparation; check the repository before dating the project history to 2016.
+- [rib-wrist-in-bin-din](https://github.com/bballdave025/rib-wrist-in-bin-din/tree/main) — broader project vision and model planning.
+  - [Baseline-planning notebook](https://github.com/bballdave025/rib-wrist-in-bin-din/blob/main/Paper_Code_Prep_01.ipynb)
+  - [Technical-paper draft](https://docs.google.com/document/d/1JAIL4PFmIm3_gScfscTj88yXKjorG7NIcXnTlT2IcSI/edit?usp=sharing)
+- [rmmfb-private](https://github.com/bballdave025/rmmfb-private) — private owner/developer workspace for rights, split, and experiment records.
+
+<hr/>
+
+<br/>
+
 # Fragment Finder
 
 ## Examples of Reused Manuscript Fragments (and of what are not so classified)
